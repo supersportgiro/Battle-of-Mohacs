@@ -1,0 +1,1 @@
+I made this version with ChatGPT and ThreeJS. This is an animated, short version of the Mohacs Battle in 1526. You fight as a Hungarian soldier against the tukrish army. Download it, unzip it! Install NodeJS and VS Studio! In Studio, Create New Terminal, type npm install and npm run dev! Then play it on your browser on localhost:5173!
